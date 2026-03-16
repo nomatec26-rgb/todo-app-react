@@ -1,0 +1,127 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+}
+
+/* MODO CLARO */
+
+body.light {
+  background: #f4f6f8;
+  color: #222;
+}
+
+/* MODO ESCURO */
+
+body.dark {
+  background: #121212;
+  color: white;
+}
+
+/* CONTAINER CENTRAL */
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* HEADER */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+h1 {
+  margin: 0;
+}
+
+/* INPUT */
+
+input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 70%;
+}
+
+/* BOTÕES */
+
+button {
+  padding: 8px 12px;
+  border: none;
+  background-color: #4CAF50;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+/* LISTA */
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+li {
+  background: white;
+  padding: 12px 15px;
+  margin-top: 12px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* BOTÃO REMOVER */
+
+li button {
+  background: #e74c3c;
+}
+
+li button:hover {
+  background: #c0392b;
+}
+
+/* DARK MODE ELEMENTOS */
+
+body.dark input {
+  background: #1e1e1e;
+  color: white;
+  border: 1px solid #555;
+}
+
+body.dark li {
+  background: #1e1e1e;
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 600px) {
+
+  input {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  button {
+    width: 100%;
+  }
+
+}
